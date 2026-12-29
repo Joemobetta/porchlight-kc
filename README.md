@@ -11,5 +11,5 @@ Static site source for Porchlight USA (https://porchlight.fun), deployed as the 
 
 ## Notes
 
-- The API Worker (`porchlight-kc-api`) is a separate Cloudflare Worker. Its source is not in this repo because it contains an embedded fallback signing secret.
-- The Supabase value in `index.html` is the public publishable (anon) key that the live site already serves to every browser. No other keys or secrets are stored in this repo.
+- The API Worker (`porchlight-kc-api`) is a separate Cloudflare Worker. Its source is not included in this repository.
+- The Supabase value in `index.html` is the public client (anon) key that the live site already serves to every browser. No other keys or secrets are stored in this repository.

@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.joemobetta.porchlightkc",
+      "sha256_cert_fingerprints": [
+        "35:61:CD:A8:65:2D:FD:70:1C:EE:5D:71:20:0E:B2:98:4C:4E:3D:B0:E4:C8:2C:CB:D3:03:45:33:47:D9:C1:04",
+        "5D:C2:F6:CA:5E:DB:22:6C:A9:93:94:45:A0:05:6B:75:A0:E9:2C:2E:57:8A:07:51:38:C1:1B:2D:96:3F:7E:52",
+        "26:C7:B1:5F:AC:F9:B8:D5:BE:A3:AD:59:AD:72:01:E8:54:54:B7:9F:0F:22:9C:ED:5D:6A:2F:53:E9:25:DE:01",
+        "50:14:7F:03:0A:DB:0E:C0:A1:BB:64:FF:B2:B0:6D:41:8A:D6:FF:1B:EC:D9:6C:F6:CC:7F:A4:56:8C:DB:FF:A2"
+      ]
+    }
+  }
+]

@@ -1,0 +1,8 @@
+.wrangler/
+out/
+*.zip
+.env
+.env.*
+*.env
+*.pem
+*.key

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /messenger
+Disallow: /messenger.html
+
+Sitemap: https://porchlight.fun/sitemap.xml

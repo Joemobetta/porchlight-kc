@@ -1,0 +1,24 @@
+{
+  "name": "Porchlight USA \u2014 Greater Kansas City Network",
+  "short_name": "Porchlight USA",
+  "description": "Greater Kansas City 55-Mile Neighborhood Network, Market, Custom Profiles & Live Chat.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1c1917",
+  "theme_color": "#0c0a09",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

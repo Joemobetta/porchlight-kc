@@ -1,0 +1,28 @@
+name: Import production source snapshot
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and unpack source snapshot
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/porchlight-kc-main.zip "https://porchlight-kc-api.smokeys328.workers.dev/media/uploads/plsrc-9c4e2a7b.zip"
+          echo "b6b5356c2d0de5e9e0c83c69819327df37556dd589e38ed243ddf7ec32ba9d01  /tmp/porchlight-kc-main.zip" | sha256sum -c -
+          mkdir -p /tmp/plsrc
+          unzip -q /tmp/porchlight-kc-main.zip -d /tmp/plsrc
+          cp -a /tmp/plsrc/. ./
+          git config user.name "Porchlight Source Sync"
+          git config user.email "porchlight-sync@users.noreply.github.com"
+          git rm -q .github/workflows/import-source.yml
+          git add -A
+          git commit -m "Import Porchlight site source (production snapshot)"
+          git push origin HEAD:main
